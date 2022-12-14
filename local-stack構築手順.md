@@ -1,6 +1,9 @@
 ローカル環境にAWS環境をエミュレートする。
 
-仮想マシン作成（CentOS Steam8 minimal）
+```
+仮想マシンを作成する（CentOS Steam8 minimal）
+```
+
 ```
 nmtui
 dnf -y update
