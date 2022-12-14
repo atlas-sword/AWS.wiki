@@ -12,6 +12,13 @@
 大規模な計算処理を実行するワークロードを整備する
 
 
+EBS
+最初はフルバックアップでその後は増分バックアップ
+
+![blog-incrementalbackup-768x254](https://user-images.githubusercontent.com/85540965/207599587-7e494ed2-804b-4fdd-bf9e-ba2b00eee6b0.png)
+
+※参考：https://www.backstore.jp/blog/2016/08/17/differential_and_increment_backup/
+
 # AWS クラウド財務管理サービス
 ## AWS CloudTrail
 **ユーザーアクティビティと API 使用状況の追跡**
@@ -57,3 +64,24 @@ Step Functions のグラフィカルコンソールでは、アプリケーシ�
 
 ## Amazon EventBridge
 AWSで発生する様々なイベントや、SaaSから発生するイベントを使用して、さらに様々なAWSサービスとつなげる
+
+Snowball Edge Storage Optimized
+80TBの容量
+
+AWS Snowball 
+AWS クラウドの内外に大量のデータを転送するペタバイト規模のデータ転送サービス
+
+Direct Connect
+VPCとオンプレミス環境とを接続する専用線接続サービス
+
+Amazon Polly
+自然言語処理と音声識別によって、文章をリアルな音声に変換するサービスです。発話できるアプリケーションを作成できるため、全く新しいタイプの音声対応製品を構築できます。
+
+Amazon Transcribe
+音声をテキストに変換する文字起こしサービスです。コールセンターの通話記録など不鮮明な音声であっても文字データにすることができます。
+
+Amazon Lex
+音声やテキストを使用して、任意のアプリケーションに対話型インターフェイスを構築するサービスです。
+
+Amazon Textract
+PDFやOCRドキュメントからテキストやデータを自動抽出するテキスト抽出サービスです。
