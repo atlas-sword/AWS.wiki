@@ -1,12 +1,14 @@
 # Compute
-## EC2：仮想サーバ
+## EC2
 **AWS上に仮想サーバーを構築**
 
-Amazon Lightsail
+## Amazon Lightsail
 **低価格の事前設定されたクラウドリソースを使用して、アプリケーションとウェブサイトを構築する**
 
 # バッチジョブ管理
-## AWS Batch：フルマネージド型バッチ処理をあらゆる規模で実行 
+## AWS Batch
+**フルマネージド型バッチ処理をあらゆる規模で実行**
+
 大規模な計算処理を実行するワークロードを整備する
 
 
@@ -16,11 +18,15 @@ Amazon Lightsail
 
 AWS アカウントのガバナンス、コンプライアンス、運用監査、リスク監査を行うためのサービスです。CloudTrail を使用すると、AWS インフラストラクチャ全体でアカウントアクティビティをログに記録し、継続的に監視し、保持できます。
 
-## AWS Cost Explorer：AWS のコストと使用量を経時的に可視化、把握、管理
+## AWS Cost Explorer
+**AWS のコストと使用量を経時的に可視化、把握、管理**
+
 コストと使用状況を表示および分析するために使用できるツールです。
 Cost Explorer はメイングラフ、コストと使用状況レポート、または Cost Explorer RI レポートを使用して、使用状況とコストを確認できます。
 
-AWS Organizations：AWS リソースをスケーリングする際に、環境を一元管理する
+AWS Organizations
+
+AWS リソースをスケーリングする際に、環境を一元管理する
 
 # コンテナ
 ## Amazon Elastic Container Registry (ECR)
