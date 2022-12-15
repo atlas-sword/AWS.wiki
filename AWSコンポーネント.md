@@ -75,33 +75,29 @@ Snowball Edge Storage Optimized
 AWS Snowball 
 AWS クラウドの内外に大量のデータを転送するペタバイト規模のデータ転送サービス
 
-Direct Connect
-VPCとオンプレミス環境とを接続する専用線接続サービス
+| Command | Description |
+| --- | --- |
+|Direct Connect|VPCとオンプレミス環境とを接続する専用線接続サービス|
+|Amazon Polly|自然言語処理と音声識別によって、文章をリアルな音声に変換するサービスです。発話できるアプリケーションを作成できるため、全く新しいタイプの音声対応製品を構築できます。|
+|Amazon Transcribe|音声をテキストに変換する文字起こしサービスです。コールセンターの通話記録など不鮮明な音声であっても文字データにすることができます。|
+|Amazon Lex|音声やテキストを使用して、任意のアプリケーションに対話型インターフェイスを構築するサービスです。|
+|Amazon Textract|PDFやOCRドキュメントからテキストやデータを自動抽出するテキスト抽出サービスです。|
 
-Amazon Polly
-自然言語処理と音声識別によって、文章をリアルな音声に変換するサービスです。発話できるアプリケーションを作成できるため、全く新しいタイプの音声対応製品を構築できます。
 
-Amazon Transcribe
-音声をテキストに変換する文字起こしサービスです。コールセンターの通話記録など不鮮明な音声であっても文字データにすることができます。
+| Command | Description |
+| --- | --- |
+|Amazon SQS|フルマネージド型のメッセージキューイングサービスです。|
+|Amazon API Gateway|AWS上でAPI を作成、公開、モニタリング するためのAPI管理サービスです。|
+|AWS Device Farm|様々なデバイスへの対応ができているかを効率的に検証する|
+|AWS Mobile Hub|モバイルアプリケーション向けにCognito、Lambda、Device Farm、PinpointなどのAWSサービスと連携してアプリケーションの構築、テスト、モニタリングを実施することができるプラットフォームです。|
+|AWS Amplify|クラウド向けWEB/モバイル開発向けのJavaScript／iOS／Androidライブラリです。|
+|AWS CodeArtifact|フルマネージド型のアーティファクトリポジトリサービスでありソフトウェア開発プロセスで使用されるソフトウェアパッケージを安全に保存、公開、および共有することができます。|
 
-Amazon Lex
-音声やテキストを使用して、任意のアプリケーションに対話型インターフェイスを構築するサービスです。
 
-Amazon Textract
-PDFやOCRドキュメントからテキストやデータを自動抽出するテキスト抽出サービスです。
-
-AWS Migration Hub
-複数の AWS およびパートナーのソリューションにまたがるアプリケーション移行の進捗状況を追跡するための情報を1カ所に集約したダッシュボードを提供します。移行にどのようなツールが使われていても、個々のアプリケーションの主要なメトリクスと進行状況を取得することができます。
-
-AWS CodeStar
-アプリケーションを迅速に開発および構築して AWS にデプロイするためのプロジェクトを生成して、管理するサービスです。
-
-CloudEndure Migration
-AWSのマイグレーションサービスの一つで、エージェント導入型の移行 / DR支援ソリューションです。
-
-AWS Transfer Family
-SFTP、FTPS、FTP プロトコルを使用して、Amazon Simple Storage Service (S3) および Amazon Elastic File System (EFS) への企業間ファイル転送を実施することができます。
-
-Amazon Rekognition
-画像分析と動画分析をアプリケーションに簡単に追加できます。
-
+| Command | Description |
+| --- | --- |
+|AWS Migration Hub|複数の AWS およびパートナーのソリューションにまたがるアプリケーション移行の進捗状況を追跡するための情報を1カ所に集約したダッシュボードを提供します。移行にどのようなツールが使われていても、個々のアプリケーションの主要なメトリクスと進行状況を取得することができます。|
+|AWS CodeStar|アプリケーションを迅速に開発および構築して AWS にデプロイするためのプロジェクトを生成して、管理するサービスです。|
+|CloudEndure Migration|AWSのマイグレーションサービスの一つで、エージェント導入型の移行 / DR支援ソリューションです。|
+|AWS Transfer Family|LSFTP、FTPS、FTP プロトコルを使用して、Amazon Simple Storage Service (S3) および Amazon Elastic File System (EFS) への企業間ファイル転送を実施することができます。|
+|Amazon Rekognition|画像分析と動画分析をアプリケーションに簡単に追加できます。|
