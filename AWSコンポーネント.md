@@ -110,3 +110,8 @@ AWS クラウドの内外に大量のデータを転送するペタバイト規�
 |CloudEndure Migration|AWSのマイグレーションサービスの一つで、エージェント導入型の移行 / DR支援ソリューションです。|
 |AWS Transfer Family|LSFTP、FTPS、FTP プロトコルを使用して、Amazon Simple Storage Service (S3) および Amazon Elastic File System (EFS) への企業間ファイル転送を実施することができます。|
 |Amazon Rekognition|画像分析と動画分析をアプリケーションに簡単に追加できます。|
+
+## 構成図
+[CloudPractitioner_All_Services-ja-452473a2ca03c03ee98700c16785f4e7.pdf](https://github.com/atlas-sword/AWS/files/10239038/CloudPractitioner_All_Services-ja-452473a2ca03c03ee98700c16785f4e7.pdf)
+
+※参考：https://moritalous.pages.dev/02a2e680204fe12c7918
