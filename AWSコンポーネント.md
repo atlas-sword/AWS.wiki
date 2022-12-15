@@ -115,3 +115,7 @@ AWS クラウドの内外に大量のデータを転送するペタバイト規�
 [CloudPractitioner_All_Services-ja-452473a2ca03c03ee98700c16785f4e7.pdf](https://github.com/atlas-sword/AWS/files/10239038/CloudPractitioner_All_Services-ja-452473a2ca03c03ee98700c16785f4e7.pdf)
 
 ※参考：https://moritalous.pages.dev/02a2e680204fe12c7918
+
+https://takake-blog.com/aws-notebook/
+
+https://security-blog-it.com/13899/
