@@ -140,11 +140,11 @@ AWS クラウドの内外に大量のデータを転送するペタバイト規�
 |Amazon EMR|AWS でビッグデータフレームワーク (Apache Hadoop や Apache Spark など) の実行を簡素化して、大量のデータを処理および分析するマネージド型クラスタープラットフォームです。|
 |Amazon Kinesis|ストリーミングデータをリアルタイムで収集、処理、分析するリアルタイムデータ処理の仕組みを構築できます。|
 
-* 移行サービス
+# 移行サービス
 | Command | Description |
 | --- | --- |
 |AWS Migration Hub|AWSへの大規模移行を実施している際に移行状況を把握するための移行管理サービスです。AWS Migration Hubを利用することで、AWSの提供する移行関連のツールの実行状況などを一元的に管理することが可能となります。|
-|AWS Application Discovery Service |オンプレミスデータセンターに関する情報を収集することによって、移行プロジェクト計画を立案するのを支援します。|
+|AWS Application Discovery Service|オンプレミスデータセンターに関する情報を収集することによって、移行プロジェクト計画を立案するのを支援します。|
 |AWS Database Migration Service （DMS）|データベースの機能に悪影響を与えずにオンプレミス環境とAWS間やAWSのデータベース間の移行をサポートするデータベース移行支援サービスです。|
 |AWS Application Migration Service (AWS MGN)|データベースではなくサーバーの移行を支援するサービスです。オンプレミスにある物理インフラ、仮想インフラおよびAzureなどの他のクラウドサービスにあるサーバーや 仮想マシンのサーバーソフトウェアを AWS クラウドで利用可能な状態に変換して、移行を自動化します。 |
 |AWS Server Migration Service|廃止|
