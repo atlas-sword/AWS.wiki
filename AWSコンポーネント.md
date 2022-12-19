@@ -5,18 +5,28 @@
 ## Amazon Lightsail
 **低価格の事前設定されたクラウドリソースを使用して、アプリケーションとウェブサイトを構築する**
 
-# バッチジョブ管理
-## AWS Batch
-**フルマネージド型バッチ処理をあらゆる規模で実行**
 
-大規模な計算処理を実行するワークロードを整備する
 
+# データベース
 | Command | Description |
 | --- | --- |
 |Amazon RDS|Aurora、PostgreSQL、MySQL、MariaDB、Oracle データベース、SQL Server。AWS Database Migration Service を使用すると、既存のデータベースを Amazon RDS に簡単に移行またはレプリケートできます。|
+|DynamoDB|フルマネージド型の可用性の高いNoSQLサービス|
+|Aurora|MySQL、PostgresSQL互換のクラウドリレーショナルデータベース。常に自動でバックアップが有効。|
+|Elasticache|完全マネージド型のNoSQL型のインメモリDB。RedisやMemcachedが利用可能|
 
-EBS
-最初はフルバックアップでその後は増分バックアップ
+# ストレージ
+| Command | Description |
+|S3|リージョンに対して設置されるクラウドストレージ。静的webコンテンツを作成可能で、AWS側でオートスケーリングが実行される。オブジェクト単位で保存される。|
+|S3 select|オブジェクトからデータの一部を取り出すことができるS3の機能|
+|S3 Transfer Acceleration|クライアントとS3バケットの間で長距離にわたる転送を高速、簡単、安全に行える。|
+|Athena|インタラクティブなクエリサービスでS3内のデータに対して簡単なSQL文で分析が可能|
+|Glacier|バックアップなどに適したクラウドストレージ|
+|Redshift|BIシステムやデータウェアハウスとして利用できる高速でシンプルなリレーショナル型のデータウェアハウスサービス。ペタバイト級のデータ処理性能を持つ。|
+|AWS Storage Gateway|オンプレミスからクラウドストレージへのアクセス提供するハイブリッドクラウドストレージ|
+|EBS|最初はフルバックアップでその後は増分バックアップ|
+
+
 
 ![blog-incrementalbackup-768x254](https://user-images.githubusercontent.com/85540965/207599587-7e494ed2-804b-4fdd-bf9e-ba2b00eee6b0.png)
 
@@ -32,6 +42,12 @@ EBS
 |タグ|AWS リソースを特定し、整理するために使用できるメタデータです。|
 |ロール|リソースに対してアクセス権限を付与する方法です。EC2やLambdaなどのAWSリソースに権限を付与する。|
 |ポリシー|アクセス制御などのルールを設定する仕組みです。「誰が」その権限を使うか、という情報は含まれません。アカウントに対して、様々なポリシーを適用して制御することが可能です。|
+
+# サポート
+| Command | Description |
+| --- | --- |
+|AWS プロフェッショナルサービス|期待するビジネス上の成果を達成するためのサポートサービス|
+|AWS コンシェルジュ|請求およびアカウントに関するサポートサービス。技術以外のサポート|
 
 # AWS クラウド財務管理サービス
 
@@ -97,6 +113,7 @@ AWS クラウドの内外に大量のデータを転送するペタバイト規�
 |AWS Amplify|クラウド向けWEB/モバイル開発向けのJavaScript／iOS／Androidライブラリです。|
 |EC2 Instance Connect|ブラウザベースのクライアント、Amazon EC2 コンソール、Amazon EC2 Instance Connect CLI、または任意の SSH クライアントによりインスタンスに接続できます。|
 |AWS OpsWorks|Chef や Puppet を使って運用を自動化する。WEBアプリケーションではなく、インフラ構成の自動化に利用。
+|AWS Batch|フルマネージド型バッチ処理をあらゆる規模で実行。大規模な計算処理を実行するワークロードを整備する|
 
 | Command | Description |
 | --- | --- |
