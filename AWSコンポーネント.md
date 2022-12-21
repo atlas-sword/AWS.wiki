@@ -6,8 +6,12 @@
 1. コスト最適化
 1. サステナビリティ（持続可能性）
 
+https://aws.amazon.com/jp/architecture/well-architected/?wa-lens-whitepapers.sort-by=item.additionalFields.sortDate&wa-lens-whitepapers.sort-order=desc&wa-guidance-whitepapers.sort-by=item.additionalFields.sortDate&wa-guidance-whitepapers.sort-order=desc
 
+https://dev.classmethod.jp/articles/aws-well-architected-guide2022/
 
+責任共有モデル
+https://aws.amazon.com/jp/compliance/shared-responsibility-model/
 
 # Compute
 | Command | Description |
