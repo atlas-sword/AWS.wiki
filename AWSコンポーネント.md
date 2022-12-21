@@ -51,12 +51,6 @@ https://aws.amazon.com/jp/compliance/shared-responsibility-model/
 |AWS Storage Gateway|オンプレミスからクラウドストレージへのアクセス提供するハイブリッドクラウドストレージ|
 |EBS|Amazon EBSはスナップショットを作成することで、ボリュームに保存されたデータを Amazon S3 にバックアップして、データ消失を防ぐことができます。最初はフルバックアップでその後は増分バックアップ。AWS KMSを利用してデータを暗号化することができます。「自動バックアップの有効化」「データ保護の有効化」という機能はありません。EBSは基本的には単一のEC2インスタンスにしかアタッチできませんが、プロビジョンドIOPSはマルチアタッチ機能を利用して複数EC2インスタンスにアタッチして、ビッグデータ処理などの並列処理に利用されます。|
 
-
-
-![blog-incrementalbackup-768x254](https://user-images.githubusercontent.com/85540965/207599587-7e494ed2-804b-4fdd-bf9e-ba2b00eee6b0.png)
-
-※参考：https://www.backstore.jp/blog/2016/08/17/differential_and_increment_backup/
-
 # 認証
 | Command | Description |
 | --- | --- |
@@ -243,11 +237,6 @@ https://aws.amazon.com/jp/compliance/shared-responsibility-model/
 |Amazon EventBridge|AWSで発生する様々なイベントや、SaaSから発生するイベントを使用して、さらに様々なAWSサービスとつなげる|
 |Amazon SES|Eメールの送受信を提供するサービスです。|
 |AWS Fargate|コンテナ向けサーバーレスコンピューティング。サーバーのスケーリング、パッチ適用、セキュリティ、管理などの運用上のオーバーヘッドを取り除くことができます。AWS Fargate はサーバーレスで従量制料金のコンピューティングエンジンであり、サーバーを管理することなくアプリケーションの構築に集中することができます。|
-
-## 構成図
-[CloudPractitioner_All_Services-ja-452473a2ca03c03ee98700c16785f4e7.pdf](https://github.com/atlas-sword/AWS/files/10239038/CloudPractitioner_All_Services-ja-452473a2ca03c03ee98700c16785f4e7.pdf)
-
-※参考：https://moritalous.pages.dev/02a2e680204fe12c7918
 
 https://takake-blog.com/aws-notebook/
 
