@@ -6,6 +6,9 @@
 1. コスト最適化
 1. サステナビリティ（持続可能性）
 
+AWS Well-Architected フレームワーク 
+https://d1.awsstatic.com/International/ja_JP/Whitepapers/AWS_Well-Architected_Framework_2018_JA_final.pdf
+
 https://aws.amazon.com/jp/architecture/well-architected/?wa-lens-whitepapers.sort-by=item.additionalFields.sortDate&wa-lens-whitepapers.sort-order=desc&wa-guidance-whitepapers.sort-by=item.additionalFields.sortDate&wa-guidance-whitepapers.sort-order=desc
 
 https://dev.classmethod.jp/articles/aws-well-architected-guide2022/
